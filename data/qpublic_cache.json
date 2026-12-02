@@ -1060,5 +1060,77 @@
     "attempts": 1,
     "next_retry": "2026-11-05",
     "fetched": "2026-11-03"
+  },
+  "00200150045": {
+    "failed": true,
+    "attempts": 1,
+    "next_retry": "2026-12-04",
+    "fetched": "2026-12-02"
+  },
+  "00950250181": {
+    "failed": true,
+    "attempts": 1,
+    "next_retry": "2026-12-04",
+    "fetched": "2026-12-02"
+  },
+  "00120150113": {
+    "failed": true,
+    "attempts": 1,
+    "next_retry": "2026-12-04",
+    "fetched": "2026-12-02"
+  },
+  "00900250047": {
+    "failed": true,
+    "attempts": 1,
+    "next_retry": "2026-12-04",
+    "fetched": "2026-12-02"
+  },
+  "00550150237": {
+    "failed": true,
+    "attempts": 1,
+    "next_retry": "2026-12-04",
+    "fetched": "2026-12-02"
+  },
+  "0017015B045": {
+    "failed": true,
+    "attempts": 1,
+    "next_retry": "2026-12-04",
+    "fetched": "2026-12-02"
+  },
+  "00780150011": {
+    "failed": true,
+    "attempts": 1,
+    "next_retry": "2026-12-04",
+    "fetched": "2026-12-02"
+  },
+  "01870350070": {
+    "failed": true,
+    "attempts": 1,
+    "next_retry": "2026-12-04",
+    "fetched": "2026-12-02"
+  },
+  "00770350061": {
+    "failed": true,
+    "attempts": 1,
+    "next_retry": "2026-12-04",
+    "fetched": "2026-12-02"
+  },
+  "0017015B074": {
+    "failed": true,
+    "attempts": 1,
+    "next_retry": "2026-12-04",
+    "fetched": "2026-12-02"
+  },
+  "09241820008": {
+    "failed": true,
+    "attempts": 1,
+    "next_retry": "2026-12-04",
+    "fetched": "2026-12-02"
+  },
+  "01360250011": {
+    "failed": true,
+    "attempts": 1,
+    "next_retry": "2026-12-04",
+    "fetched": "2026-12-02"
   }
 }
