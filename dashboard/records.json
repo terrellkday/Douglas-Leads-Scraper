@@ -1,26 +1,26 @@
 {
-  "fetched_at": "2026-12-08T07:09:59.934899-05:00",
+  "fetched_at": "2026-12-09T07:09:39.097160-05:00",
   "source": "Douglas County GA Public Records",
   "date_range": {
-    "start": "2026-12-05",
-    "end": "2026-12-08"
+    "start": "2026-12-06",
+    "end": "2026-12-09"
   },
   "run_window": {
-    "start": "2026-12-05",
-    "end": "2026-12-08"
+    "start": "2026-12-06",
+    "end": "2026-12-09"
   },
   "archive_range": {
     "start": "2026-10-02",
-    "end": "2026-12-02"
+    "end": "2026-12-09"
   },
   "filed_range": {
     "start": "2026-09-01",
-    "end": "2026-12-02"
+    "end": "2026-12-09"
   },
-  "new_this_run": 0,
-  "archive_total": 701,
+  "new_this_run": 6,
+  "archive_total": 707,
   "dashboard_days": 120,
-  "total": 701,
+  "total": 707,
   "with_address": 662,
   "sources_report": {
     "parcels": {
@@ -44,7 +44,7 @@
     "legal_notices": {
       "ok": true,
       "status": "ok",
-      "count": 6,
+      "count": 9,
       "error": ""
     },
     "tax_sales": {
@@ -94,7 +94,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -138,7 +138,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -181,7 +181,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -224,7 +224,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -267,7 +267,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -310,7 +310,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -353,7 +353,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -396,7 +396,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -439,7 +439,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -482,7 +482,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -525,7 +525,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -568,7 +568,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -611,7 +611,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -707,6 +707,300 @@
       "first_seen": "2026-11-03"
     },
     {
+      "doc_num": "GPN-GA260029",
+      "doc_type": "Notice of Sale Under Power",
+      "filed": "2026-12-09",
+      "cat": "FC",
+      "cat_label": "Pre-Foreclosure",
+      "owner": "Bridget Ball Porter",
+      "parcel_owner": "",
+      "name_order": "natural",
+      "grantee": "",
+      "amount": null,
+      "legal": "Douglas County Sentinel Wednesday, December 09, 2026 City: Douglasville County: Douglas GA2600295459 Notice Of Foreclosure Sale Under Power Douglas County, Georgia Under and by virtue of the Power of Sale contained in a Security Deed given by Bridget Ball Porter to Mortgage Electronic Registration Systems, Inc., As Grantee, As Nominee For Movement Mortgage, LLC, Its Successors An ... click 'view' to open the full text.",
+      "parcel_id": "",
+      "prop_address": "",
+      "prop_city": "",
+      "prop_state": "GA",
+      "prop_zip": "",
+      "pub_city": "Douglasville",
+      "mail_address": "",
+      "mail_city": "",
+      "mail_state": "",
+      "mail_zip": "",
+      "owner_occupied": null,
+      "clerk_url": "https://www.georgiapublicnotice.com/search.aspx",
+      "source": "Georgia Public Notice (legal organ advertisement)",
+      "foreclosure_sale_date": "",
+      "tax_sale_date": "",
+      "years_delinquent": "",
+      "heirs_unknown": false,
+      "notice_number": "GA260029",
+      "status": "active",
+      "match_confidence": 0.0,
+      "match_method": "none",
+      "last_verified": "2026-12-09",
+      "flags": [
+        "Pre-foreclosure",
+        "New this week"
+      ],
+      "score": 65,
+      "county": "Douglas",
+      "first_seen": "2026-11-04"
+    },
+    {
+      "doc_num": "GPN-2c1a735bca8cdc96",
+      "doc_type": "Notice of Sale Under Power",
+      "filed": "2026-12-09",
+      "cat": "FC",
+      "cat_label": "Pre-Foreclosure",
+      "owner": "CHRISTOPHER ARY MATA",
+      "parcel_owner": "",
+      "name_order": "natural",
+      "grantee": "",
+      "amount": null,
+      "legal": "Douglas County Sentinel Wednesday, December 09, 2026 City: Douglasville County: Douglas NOTICE OF FORECLOSURE SALE UNDER POWER CONTAINED IN SECURITY DEED STATE OF GEORGIA, COUNTY OF DOUGLAS Under and by virtue of the power of sale contained in a certain security deed executed by CHRISTOPHER ARY MATA, hereinafter referred to as Grantor, to MORTGAGE ELECTRONIC REGISTRATION SYSTEMS, INC., ... click 'view' to open the full text.",
+      "parcel_id": "",
+      "prop_address": "",
+      "prop_city": "",
+      "prop_state": "GA",
+      "prop_zip": "",
+      "pub_city": "Douglasville",
+      "mail_address": "",
+      "mail_city": "",
+      "mail_state": "",
+      "mail_zip": "",
+      "owner_occupied": null,
+      "clerk_url": "https://www.georgiapublicnotice.com/search.aspx",
+      "source": "Georgia Public Notice (legal organ advertisement)",
+      "foreclosure_sale_date": "",
+      "tax_sale_date": "",
+      "years_delinquent": "",
+      "heirs_unknown": false,
+      "notice_number": "2c1a735bca8cdc96",
+      "status": "active",
+      "match_confidence": 0.0,
+      "match_method": "none",
+      "last_verified": "2026-12-09",
+      "flags": [
+        "Pre-foreclosure",
+        "New this week"
+      ],
+      "score": 65,
+      "county": "Douglas",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "doc_num": "GPN-80e6684c546af56c",
+      "doc_type": "Notice of Sale Under Power",
+      "filed": "2026-12-09",
+      "cat": "FC",
+      "cat_label": "Pre-Foreclosure",
+      "owner": "Jose Alvarez Contreras",
+      "parcel_owner": "",
+      "name_order": "natural",
+      "grantee": "",
+      "amount": null,
+      "legal": "Douglas County Sentinel Wednesday, December 09, 2026 City: Douglasville County: Douglas NOTICE OF SALE UNDER POWER, DOUGLAS COUNTY Pursuant to the Power of Sale contained in a Security Deed given by Jose Alvarez Contreras to Mortgage Electronic Registration Systems, Inc., as grantee, as nominee for CrossCountry Mortgage, LLC, its successors and assigns dated 11/18/2025 and recorded ... click 'view' to open the full text.",
+      "parcel_id": "",
+      "prop_address": "",
+      "prop_city": "",
+      "prop_state": "GA",
+      "prop_zip": "",
+      "pub_city": "Douglasville",
+      "mail_address": "",
+      "mail_city": "",
+      "mail_state": "",
+      "mail_zip": "",
+      "owner_occupied": null,
+      "clerk_url": "https://www.georgiapublicnotice.com/search.aspx",
+      "source": "Georgia Public Notice (legal organ advertisement)",
+      "foreclosure_sale_date": "",
+      "tax_sale_date": "",
+      "years_delinquent": "",
+      "heirs_unknown": false,
+      "notice_number": "80e6684c546af56c",
+      "status": "active",
+      "match_confidence": 0.0,
+      "match_method": "none",
+      "last_verified": "2026-12-09",
+      "flags": [
+        "Pre-foreclosure",
+        "New this week"
+      ],
+      "score": 65,
+      "county": "Douglas",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "doc_num": "GPN-71753f20b413bd9c",
+      "doc_type": "Notice of Sale Under Power",
+      "filed": "2026-12-09",
+      "cat": "FC",
+      "cat_label": "Pre-Foreclosure",
+      "owner": "VASHANN DENISE VALDEZ, BRIANNA NICOLE",
+      "parcel_owner": "",
+      "name_order": "natural",
+      "grantee": "",
+      "amount": null,
+      "legal": "Douglas County Sentinel Wednesday, December 09, 2026 City: Douglasville County: Douglas NOTICE OF SALE UNDER POWER GEORGIA, DOUGLAS COUNTY Under and by virtue of the Power of Sale contained in that certain Security Deed given by VASHANN DENISE VALDEZ, BRIANNA NICOLE VALDEZ and TENEAH RICHARDS, as joint tenants with right of survivorship to Mortgage Electronic Registration Systems, ... click 'view' to open the full text.",
+      "parcel_id": "",
+      "prop_address": "",
+      "prop_city": "",
+      "prop_state": "GA",
+      "prop_zip": "",
+      "pub_city": "Douglasville",
+      "mail_address": "",
+      "mail_city": "",
+      "mail_state": "",
+      "mail_zip": "",
+      "owner_occupied": null,
+      "clerk_url": "https://www.georgiapublicnotice.com/search.aspx",
+      "source": "Georgia Public Notice (legal organ advertisement)",
+      "foreclosure_sale_date": "",
+      "tax_sale_date": "",
+      "years_delinquent": "",
+      "heirs_unknown": false,
+      "notice_number": "71753f20b413bd9c",
+      "status": "active",
+      "match_confidence": 0.0,
+      "match_method": "none",
+      "last_verified": "2026-12-09",
+      "flags": [
+        "Pre-foreclosure",
+        "New this week"
+      ],
+      "score": 65,
+      "county": "Douglas",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "doc_num": "GPN-ff68ee0dd71ff57c",
+      "doc_type": "Notice of Sale Under Power",
+      "filed": "2026-12-09",
+      "cat": "FC",
+      "cat_label": "Pre-Foreclosure",
+      "owner": "Darrell Anthony Shepard and Serena Johnson",
+      "parcel_owner": "",
+      "name_order": "natural",
+      "grantee": "",
+      "amount": null,
+      "legal": "Douglas County Sentinel Wednesday, December 09, 2026 City: Douglasville County: Douglas NOTICE OF SALE UNDER POWER, DOUGLAS COUNTY Pursuant to the Power of Sale contained in a Security Deed given by Darrell Anthony Shepard and Serena Johnson to Mortgage Electronic Registration Systems, Inc., as grantee, as nominee for FBC Mortgage, LLC, its successors and assigns dated 5/26/2017 and ... click 'view' to open the full text.",
+      "parcel_id": "",
+      "prop_address": "",
+      "prop_city": "",
+      "prop_state": "GA",
+      "prop_zip": "",
+      "pub_city": "Douglasville",
+      "mail_address": "",
+      "mail_city": "",
+      "mail_state": "",
+      "mail_zip": "",
+      "owner_occupied": null,
+      "clerk_url": "https://www.georgiapublicnotice.com/search.aspx",
+      "source": "Georgia Public Notice (legal organ advertisement)",
+      "foreclosure_sale_date": "",
+      "tax_sale_date": "",
+      "years_delinquent": "",
+      "heirs_unknown": false,
+      "notice_number": "ff68ee0dd71ff57c",
+      "status": "active",
+      "match_confidence": 0.0,
+      "match_method": "none",
+      "last_verified": "2026-12-09",
+      "flags": [
+        "Pre-foreclosure",
+        "New this week"
+      ],
+      "score": 65,
+      "county": "Douglas",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "doc_num": "GPN-4032b6a1f9c9a171",
+      "doc_type": "Notice of Sale Under Power",
+      "filed": "2026-12-09",
+      "cat": "FC",
+      "cat_label": "Pre-Foreclosure",
+      "owner": "Balewa Muhammad",
+      "parcel_owner": "",
+      "name_order": "natural",
+      "grantee": "",
+      "amount": null,
+      "legal": "Douglas County Sentinel Wednesday, December 09, 2026 City: Douglasville County: Douglas NOTICE OF FORECLOSURE SALE UNDER POWER DOUGLAS COUNTY, GEORGIA Under and by virtue of the Power of Sale contained in a Security Deed given by Balewa Muhammad to Mortgage Electronic Registration Systems, Inc., as grantee, as nominee for Dana Capital Group, dated November 17, 2006, and recorded in ... click 'view' to open the full text.",
+      "parcel_id": "",
+      "prop_address": "",
+      "prop_city": "",
+      "prop_state": "GA",
+      "prop_zip": "",
+      "pub_city": "Douglasville",
+      "mail_address": "",
+      "mail_city": "",
+      "mail_state": "",
+      "mail_zip": "",
+      "owner_occupied": null,
+      "clerk_url": "https://www.georgiapublicnotice.com/search.aspx",
+      "source": "Georgia Public Notice (legal organ advertisement)",
+      "foreclosure_sale_date": "",
+      "tax_sale_date": "",
+      "years_delinquent": "",
+      "heirs_unknown": false,
+      "notice_number": "4032b6a1f9c9a171",
+      "status": "active",
+      "match_confidence": 0.0,
+      "match_method": "none",
+      "last_verified": "2026-12-09",
+      "flags": [
+        "Pre-foreclosure",
+        "New this week"
+      ],
+      "score": 65,
+      "county": "Douglas",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "doc_num": "GPN-1fae7bc5128bb572",
+      "doc_type": "Notice of Sale Under Power",
+      "filed": "2026-12-09",
+      "cat": "FC",
+      "cat_label": "Pre-Foreclosure",
+      "owner": "SADIYA DENIS",
+      "parcel_owner": "",
+      "name_order": "natural",
+      "grantee": "",
+      "amount": 35.0,
+      "legal": "Douglas County Sentinel Wednesday, December 09, 2026 City: Douglasville County: Douglas STATE OF GEORGIA COUNTY OF DOUGLAS NOTICE OF SALE UNDER POWER Pursuant to the power of sale contained in the Security Deed executed by SADIYA DENIS to MORTGAGE ELECTRONIC REGISTRATION SYSTEMS, INC., AS GRANTEE, AS NOMINEE FOR UNITED WHOLESALE MORTGAGE, LLC in the original principal amount of $35 ... click 'view' to open the full text.",
+      "parcel_id": "",
+      "prop_address": "",
+      "prop_city": "",
+      "prop_state": "GA",
+      "prop_zip": "",
+      "pub_city": "Douglasville",
+      "mail_address": "",
+      "mail_city": "",
+      "mail_state": "",
+      "mail_zip": "",
+      "owner_occupied": null,
+      "clerk_url": "https://www.georgiapublicnotice.com/search.aspx",
+      "source": "Georgia Public Notice (legal organ advertisement)",
+      "foreclosure_sale_date": "",
+      "tax_sale_date": "",
+      "years_delinquent": "",
+      "heirs_unknown": false,
+      "notice_number": "1fae7bc5128bb572",
+      "status": "active",
+      "match_confidence": 0.0,
+      "match_method": "none",
+      "last_verified": "2026-12-09",
+      "flags": [
+        "Pre-foreclosure",
+        "New this week"
+      ],
+      "score": 65,
+      "county": "Douglas",
+      "first_seen": "2026-12-09"
+    },
+    {
       "doc_num": "GPN-e1f450ee7141b3bb",
       "doc_type": "Notice of Sale Under Power",
       "filed": "2026-12-02",
@@ -781,7 +1075,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -823,7 +1117,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -866,7 +1160,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -909,7 +1203,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -951,7 +1245,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -993,7 +1287,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -1035,7 +1329,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -1077,7 +1371,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -1119,7 +1413,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -1161,7 +1455,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -1203,7 +1497,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -1246,7 +1540,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -1288,7 +1582,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -1330,7 +1624,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -1372,7 +1666,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -1414,7 +1708,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -1456,7 +1750,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -1499,7 +1793,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -1541,7 +1835,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -1583,7 +1877,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -1625,7 +1919,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -1667,7 +1961,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -1709,7 +2003,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -1751,7 +2045,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -1793,7 +2087,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -1835,7 +2129,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -1877,7 +2171,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -1919,7 +2213,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -1961,7 +2255,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -2003,7 +2297,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -2045,7 +2339,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -2087,7 +2381,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -2129,7 +2423,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -2171,7 +2465,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -2213,7 +2507,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -2255,7 +2549,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -2297,7 +2591,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -2339,7 +2633,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -2381,7 +2675,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -2423,7 +2717,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -2465,7 +2759,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -2507,7 +2801,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -2549,7 +2843,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -2591,7 +2885,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -2633,7 +2927,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -2675,7 +2969,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -2717,7 +3011,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -2759,7 +3053,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -2801,7 +3095,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -2843,7 +3137,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -2885,7 +3179,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -2927,7 +3221,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -2970,7 +3264,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -3013,7 +3307,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -3056,7 +3350,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -3098,7 +3392,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -3140,7 +3434,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -3182,7 +3476,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -3224,7 +3518,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -3266,7 +3560,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -3308,7 +3602,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -3350,7 +3644,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -3392,7 +3686,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -3434,7 +3728,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -3476,7 +3770,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -3518,7 +3812,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -3561,7 +3855,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -3604,7 +3898,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -3646,7 +3940,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -3688,7 +3982,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -3730,7 +4024,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -3772,7 +4066,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -3814,7 +4108,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -3856,7 +4150,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -3898,7 +4192,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -3940,7 +4234,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -3982,7 +4276,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -4024,7 +4318,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -4066,7 +4360,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -4109,7 +4403,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -4151,7 +4445,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -4193,7 +4487,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -4236,7 +4530,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -4278,7 +4572,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -4320,7 +4614,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -4362,7 +4656,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -4404,7 +4698,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -4447,7 +4741,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -4490,7 +4784,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -4533,7 +4827,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -4576,7 +4870,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -4618,7 +4912,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -4660,7 +4954,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -4702,7 +4996,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -4744,7 +5038,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -4786,7 +5080,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -4829,7 +5123,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -4872,7 +5166,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -4915,7 +5209,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -4957,7 +5251,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -4999,7 +5293,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -5041,7 +5335,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -5083,7 +5377,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -5125,7 +5419,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -5167,7 +5461,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -5209,7 +5503,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -5251,7 +5545,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -5293,7 +5587,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -5335,7 +5629,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -5378,7 +5672,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -5421,7 +5715,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -5463,7 +5757,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -5505,7 +5799,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -5547,7 +5841,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -5589,7 +5883,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -5632,7 +5926,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -5674,7 +5968,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -5716,7 +6010,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -5758,7 +6052,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -5800,7 +6094,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -5842,7 +6136,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -5884,7 +6178,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -5926,7 +6220,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -5968,7 +6262,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -6010,7 +6304,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -6052,7 +6346,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -6094,7 +6388,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -6136,7 +6430,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -6178,7 +6472,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -6221,7 +6515,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -6264,7 +6558,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -6306,7 +6600,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -6349,7 +6643,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -6391,7 +6685,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -6433,7 +6727,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -6476,7 +6770,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -6518,7 +6812,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -6560,7 +6854,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -6602,7 +6896,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -6644,7 +6938,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -6686,7 +6980,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -6728,7 +7022,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -6770,7 +7064,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -6812,7 +7106,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -6854,7 +7148,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -6896,7 +7190,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -6938,7 +7232,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -6980,7 +7274,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -7022,7 +7316,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -7064,7 +7358,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -7106,7 +7400,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -7148,7 +7442,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -7190,7 +7484,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -7232,7 +7526,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -7274,7 +7568,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -7316,7 +7610,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -7358,7 +7652,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -7400,7 +7694,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -7442,7 +7736,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -7484,7 +7778,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -7527,7 +7821,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -7569,7 +7863,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -7611,7 +7905,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -7653,7 +7947,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -7696,7 +7990,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -7738,7 +8032,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -7780,7 +8074,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -7822,7 +8116,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -7864,7 +8158,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -7906,7 +8200,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -7948,7 +8242,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -7990,7 +8284,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -8032,7 +8326,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -8074,7 +8368,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -8116,7 +8410,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -8159,7 +8453,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -8202,7 +8496,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -8245,7 +8539,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -8287,7 +8581,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -8330,7 +8624,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -8372,7 +8666,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -8414,7 +8708,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -8456,7 +8750,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -8498,7 +8792,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -8540,7 +8834,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -8582,7 +8876,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -8624,7 +8918,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -8666,7 +8960,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -8708,7 +9002,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -8750,7 +9044,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -8792,7 +9086,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -8834,7 +9128,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -8876,7 +9170,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -8918,7 +9212,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -8960,7 +9254,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -9002,7 +9296,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -9044,7 +9338,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -9086,7 +9380,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -9128,7 +9422,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -9170,7 +9464,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -9212,7 +9506,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -9255,7 +9549,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -9297,7 +9591,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -9339,7 +9633,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -9381,7 +9675,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -9423,7 +9717,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -9466,7 +9760,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -9508,7 +9802,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -9550,7 +9844,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -9592,7 +9886,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -9634,7 +9928,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -9676,7 +9970,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -9718,7 +10012,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -9760,7 +10054,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -9802,7 +10096,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -9844,7 +10138,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -9887,7 +10181,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -9929,7 +10223,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -9971,7 +10265,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -10013,7 +10307,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -10055,7 +10349,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -10097,7 +10391,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -10139,7 +10433,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -10181,7 +10475,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -10223,7 +10517,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -10265,7 +10559,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -10307,7 +10601,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -10349,7 +10643,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -10391,7 +10685,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -10433,7 +10727,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -10475,7 +10769,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -10517,7 +10811,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -10559,7 +10853,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -10601,7 +10895,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -10644,7 +10938,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -10686,7 +10980,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -10728,7 +11022,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -10770,7 +11064,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -10812,7 +11106,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -10854,7 +11148,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -10897,7 +11191,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -10939,7 +11233,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -10981,7 +11275,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -11023,7 +11317,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -11065,7 +11359,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -11107,7 +11401,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -11149,7 +11443,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -11191,7 +11485,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -11233,7 +11527,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -11276,7 +11570,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -11318,7 +11612,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -11360,7 +11654,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -11402,7 +11696,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -11444,7 +11738,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -11487,7 +11781,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -11530,7 +11824,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -11572,7 +11866,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -11614,7 +11908,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -11656,7 +11950,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -11698,7 +11992,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -11740,7 +12034,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -11782,7 +12076,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -11824,7 +12118,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -11866,7 +12160,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -11908,7 +12202,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -11950,7 +12244,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -11992,7 +12286,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -12034,7 +12328,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -12076,7 +12370,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -12118,7 +12412,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -12160,7 +12454,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -12202,7 +12496,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -12244,7 +12538,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -12286,7 +12580,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -12328,7 +12622,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -12370,7 +12664,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -12412,7 +12706,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -12454,7 +12748,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -12496,7 +12790,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -12538,7 +12832,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -12580,7 +12874,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -12622,7 +12916,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -12664,7 +12958,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -12706,7 +13000,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -12748,7 +13042,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -12790,7 +13084,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -12832,7 +13126,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -12874,7 +13168,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -12916,7 +13210,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -12958,7 +13252,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -13000,7 +13294,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -13042,7 +13336,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -13084,7 +13378,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -13126,7 +13420,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -13168,7 +13462,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -13211,7 +13505,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -13254,7 +13548,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -13297,7 +13591,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -13340,7 +13634,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -13383,7 +13677,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -13426,7 +13720,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -13469,7 +13763,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -13512,7 +13806,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -13555,7 +13849,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -13598,7 +13892,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -13641,7 +13935,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -13684,7 +13978,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -13726,7 +14020,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -13769,7 +14063,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -13812,7 +14106,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -13855,7 +14149,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -13898,7 +14192,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -13941,7 +14235,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -13984,7 +14278,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -14027,7 +14321,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -14070,7 +14364,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -14113,7 +14407,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -14155,7 +14449,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -14198,7 +14492,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -14240,7 +14534,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -14282,7 +14576,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -14324,7 +14618,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -14366,7 +14660,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -14408,7 +14702,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -14450,7 +14744,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -14492,7 +14786,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -14534,7 +14828,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -14576,7 +14870,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -14618,7 +14912,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -14660,7 +14954,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -14702,7 +14996,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -14744,7 +15038,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -14786,7 +15080,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -14828,7 +15122,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -14871,7 +15165,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -14913,7 +15207,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -14955,7 +15249,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -14997,7 +15291,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -15039,7 +15333,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -15081,7 +15375,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -15123,7 +15417,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -15165,7 +15459,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -15207,7 +15501,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -15249,7 +15543,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -15291,7 +15585,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -15333,7 +15627,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -15375,7 +15669,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -15417,7 +15711,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -15459,7 +15753,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -15501,7 +15795,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -15543,7 +15837,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -15585,7 +15879,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -15627,7 +15921,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -15669,7 +15963,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -15711,7 +16005,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -15753,7 +16047,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -15795,7 +16089,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -15837,7 +16131,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -15879,7 +16173,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -15921,7 +16215,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -15963,7 +16257,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -16005,7 +16299,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -16047,7 +16341,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -16089,7 +16383,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -16131,7 +16425,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -16173,7 +16467,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -16215,7 +16509,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -16257,7 +16551,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -16299,7 +16593,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -16341,7 +16635,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -16383,7 +16677,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -16425,7 +16719,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -16467,7 +16761,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -16509,7 +16803,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -16552,7 +16846,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -16594,7 +16888,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -16636,7 +16930,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -16678,7 +16972,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -16720,7 +17014,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -16762,7 +17056,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -16804,7 +17098,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -16846,7 +17140,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -16888,7 +17182,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -16930,7 +17224,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -16972,7 +17266,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -17014,7 +17308,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -17056,7 +17350,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -17098,7 +17392,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -17140,7 +17434,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -17182,7 +17476,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -17224,7 +17518,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -17266,7 +17560,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -17308,7 +17602,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -17350,7 +17644,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -17392,7 +17686,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -17434,7 +17728,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -17476,7 +17770,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -17518,7 +17812,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -17560,7 +17854,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -17602,7 +17896,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -17644,7 +17938,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -17686,7 +17980,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -17728,7 +18022,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -17770,7 +18064,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -17812,7 +18106,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -17854,7 +18148,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -17896,7 +18190,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -17938,7 +18232,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -17980,7 +18274,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -18022,7 +18316,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -18064,7 +18358,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -18106,7 +18400,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -18148,7 +18442,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -18190,7 +18484,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -18232,7 +18526,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -18275,7 +18569,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -18317,7 +18611,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -18359,7 +18653,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -18401,7 +18695,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -18443,7 +18737,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -18485,7 +18779,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -18527,7 +18821,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -18569,7 +18863,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -18611,7 +18905,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -18653,7 +18947,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -18695,7 +18989,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -18737,7 +19031,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -18779,7 +19073,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -18821,7 +19115,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -18863,7 +19157,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -18905,7 +19199,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -18947,7 +19241,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -18989,7 +19283,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -19031,7 +19325,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -19073,7 +19367,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -19115,7 +19409,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -19157,7 +19451,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -19199,7 +19493,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -19241,7 +19535,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -19284,7 +19578,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -19326,7 +19620,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -19368,7 +19662,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -19411,7 +19705,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -19453,7 +19747,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -19495,7 +19789,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -19537,7 +19831,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -19579,7 +19873,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -19621,7 +19915,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -19663,7 +19957,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -19705,7 +19999,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -19747,7 +20041,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -19789,7 +20083,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -19831,7 +20125,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -19873,7 +20167,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -19915,7 +20209,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -19957,7 +20251,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -19999,7 +20293,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -20041,7 +20335,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -20083,7 +20377,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -20125,7 +20419,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -20167,7 +20461,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -20210,7 +20504,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -20252,7 +20546,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -20294,7 +20588,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -20336,7 +20630,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -20378,7 +20672,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -20420,7 +20714,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -20462,7 +20756,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -20504,7 +20798,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -20546,7 +20840,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -20588,7 +20882,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -20630,7 +20924,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -20672,7 +20966,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -20714,7 +21008,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -20756,7 +21050,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -20798,7 +21092,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -20840,7 +21134,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -20882,7 +21176,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -20924,7 +21218,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -20966,7 +21260,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -21008,7 +21302,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -21050,7 +21344,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -21092,7 +21386,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -21134,7 +21428,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -21176,7 +21470,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -21218,7 +21512,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -21260,7 +21554,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -21303,7 +21597,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -21345,7 +21639,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -21388,7 +21682,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -21430,7 +21724,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -21472,7 +21766,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -21515,7 +21809,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -21557,7 +21851,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -21599,7 +21893,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -21641,7 +21935,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -21683,7 +21977,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -21725,7 +22019,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -21767,7 +22061,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -21809,7 +22103,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -21851,7 +22145,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -21893,7 +22187,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -21935,7 +22229,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -21977,7 +22271,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -22019,7 +22313,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -22061,7 +22355,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -22103,7 +22397,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -22145,7 +22439,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -22187,7 +22481,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -22229,7 +22523,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -22271,7 +22565,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -22313,7 +22607,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -22355,7 +22649,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period",
@@ -22398,7 +22692,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -22440,7 +22734,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -22482,7 +22776,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -22524,7 +22818,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -22566,7 +22860,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "Past tax sale / redemption period"
@@ -22735,48 +23029,6 @@
       "match_confidence": 0.0,
       "match_method": "none",
       "last_verified": "2026-12-01",
-      "flags": [
-        "Pre-foreclosure",
-        "New this week"
-      ],
-      "score": 65,
-      "county": "Douglas",
-      "first_seen": "2026-11-04"
-    },
-    {
-      "doc_num": "GPN-GA260029",
-      "doc_type": "Notice of Sale Under Power",
-      "filed": "2026-11-25",
-      "cat": "FC",
-      "cat_label": "Pre-Foreclosure",
-      "owner": "Elijah O Champion",
-      "parcel_owner": "",
-      "name_order": "natural",
-      "grantee": "",
-      "amount": null,
-      "legal": "Douglas County Sentinel Wednesday, November 25, 2026 City: Douglasville County: Douglas GA2600293890 Notice Of Foreclosure Sale Under Power Douglas County, Georgia by Under and by virtue of the Power of Sale contained in a Security Deed given by Elijah O Champion to Mortgage Electronic Registration Systems, Inc., As Grantee, As Nominee For Southeast Mortgage Of Georgia, Inc., dated ... click 'view' to open the full text.",
-      "parcel_id": "",
-      "prop_address": "",
-      "prop_city": "",
-      "prop_state": "GA",
-      "prop_zip": "",
-      "pub_city": "Douglasville",
-      "mail_address": "",
-      "mail_city": "",
-      "mail_state": "",
-      "mail_zip": "",
-      "owner_occupied": null,
-      "clerk_url": "https://www.georgiapublicnotice.com/search.aspx",
-      "source": "Georgia Public Notice (legal organ advertisement)",
-      "foreclosure_sale_date": "",
-      "tax_sale_date": "",
-      "years_delinquent": "",
-      "heirs_unknown": false,
-      "notice_number": "GA260029",
-      "status": "active",
-      "match_confidence": 0.0,
-      "match_method": "none",
-      "last_verified": "2026-11-27",
       "flags": [
         "Pre-foreclosure",
         "New this week"
@@ -29352,7 +29604,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-09",
       "flags": [
         "Tax delinquent",
         "New this week"
